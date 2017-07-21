@@ -1,8 +1,9 @@
-## is(value): try to return value's constructor
-return Function or null or undefined
+## is(value)  
+try to return value's constructor  
+return type: Function || null || undefined
     
-### Basically "is[methods]" are matching value of type
-return Boolean;
+### Basically "is[methods]" are matching value of type  
+return type: Boolean;
 - is.array(Value);
 - is.object(Value);
 - is.function(Value);
@@ -12,8 +13,9 @@ return Boolean;
 - is.symbol(Value);
 - is.null(Value);
 - is.defined(Value): is Value not undefined;
-### Applicably "is[methods]" are useful case;
-return Boolean;
+
+### Applicably "is[methods]" are useful case;  
+return type: Boolean;
 
 - is.blank(Value)  
 If Value is blank string, return true  
