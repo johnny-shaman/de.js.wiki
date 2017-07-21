@@ -1,3 +1,3 @@
-Functions
 - [is](is)
 - [de](de)
+- [Redefine Function](Function)
