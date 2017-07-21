@@ -1,4 +1,4 @@
-## is(Value): try to return Value.constructor
+## is(value): try to return value's constructor
 returning Function || null || undefined
     
 ### Basically "is[methods]" are matching value of type
