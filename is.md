@@ -18,8 +18,11 @@ returning Boolean;
 ### Applicably "is[methods]" are useful case;
 returning Boolean;
 
-* is.blank(Value):        If Value is blank string, return true;
-* is.pure(Value):         If Value is Object or Array, return true;
+* is.blank(Value)
+ If Value is blank string, return true;
+
+* is.pure(Value)
+ If Value is Object or Array, return true;
 * is.nan(Value):          If Value is primitive Number but Value is NaN, return true;
 * is.self(Proto):         If Proto is Proto.constructor.prototype, return true;
 * is.valid(Value):        If Value is held any value, return true;
