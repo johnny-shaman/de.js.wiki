@@ -1,2 +1,3 @@
 Functions
-* [is](is)
+- [is](is)
+- [de](de)
