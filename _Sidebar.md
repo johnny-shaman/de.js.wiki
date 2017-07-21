@@ -1,2 +1,2 @@
-Functions br
-[is](is)
+Functions
+* [is](is)
