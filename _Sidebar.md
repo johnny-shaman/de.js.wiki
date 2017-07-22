@@ -1,4 +1,4 @@
 - [is](is)
 - [de](de)
-- [Redefine Function](Function)
-- [Redefine Object](Object)
+- [Function](Function)
+- [Object](Object)
