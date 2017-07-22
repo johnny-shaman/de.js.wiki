@@ -3,3 +3,4 @@
 - [Function](Function)
 - [Object](Object)
 - [Array](Array)
+- [String](String)
