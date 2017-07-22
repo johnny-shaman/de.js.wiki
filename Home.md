@@ -2,6 +2,8 @@
 ## What's a fact of javascript.
 ### Surely you think 
 - long long property name...
+- What's spagetti ?  
+object.property.method(object.property.property).property(object.property)(object.property.property.pro...)
 - OOP ? But ! this isn't this !!!
 - promise ? generator ? It's Juicy ?
 - Where is myself ? Who is me ?
