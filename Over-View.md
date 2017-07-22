@@ -28,7 +28,7 @@ class MyButton {
         this.each((v, k) => e.$.outer.$(p.$(k + ": " + v)));
     }
 }
-$.body.$(article.$(new MyButton()));
+$.body.$(article.$(new MyButton().$));
 ~~~
 
 ~~~javascript
@@ -45,7 +45,7 @@ let MyButton = function () {
         this.each((v, k) => e.$.outer.$(p.$(k + ": " + v)));
     }
 });
-$.body.$(article.$(new MyButton()));
+$.body.$(article.$(new MyButton().$));
 ~~~
 
 Let's hack it!
