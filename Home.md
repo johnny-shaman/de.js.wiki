@@ -2,7 +2,7 @@
 ## What's a fact of javascript.
 ### Surely you think 
 - long long property name...
-- What's spagetti ?  
+- What a spagetti code it is!  
 object.property.method(object.property.property).property(object.property)(object.property.property.pro...)
 - OOP ? But ! this isn't this !!!
 - promise ? generator ? It's Juicy ?
