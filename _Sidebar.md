@@ -1,4 +1,4 @@
-- [$]($)
+- [\$](\$)
 - [is](is)
 - [de](de)
 - [Function](Function)
