@@ -1,4 +1,4 @@
-## Redefine Function.prototype
+## defined at Function.prototype
 
 - function it () {}.keep  
 function.prototype.constructor sets itselves  
