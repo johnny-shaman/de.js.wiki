@@ -13,25 +13,6 @@
 ## de.js is very friendly of OOP
 ### Sample code
 ~~~javascript
-class MyButton {
-    consutructor () {
-        this
-        ._({
-            Alice: "Who are you ?",
-            CheshireCat: "I not interested about you."
-        })
-        ._(button.$("Push Me"))
-        .on("click");
-    }
-
-    click (e) {
-        this.each((v, k) => e.$.outer.$(p.$(k + ": " + v)));
-    }
-}
-$.body.$(article.$(new MyButton().$));
-~~~
-
-~~~javascript
 let MyButton = function () {
     this
     ._({
