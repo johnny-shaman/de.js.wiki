@@ -1,4 +1,4 @@
-## Redefine Object.prototype  
+## Defined at Object.prototype  
 - .$  
 object.$ will stock can be a EventTarget  
 Caution: You don't set any value in it.  
