@@ -1,4 +1,4 @@
-## Defined Event.prototype  
+## Defined at Event.prototype  
   
 - .$  
 It's a shorthand of Get Event.target  
