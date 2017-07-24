@@ -1,3 +1,4 @@
+## Foundation
 - [\$](\$)
 - [is](is)
 - [de](de)
@@ -5,4 +6,5 @@
 - [Object](Object)
 - [Array](Array)
 - [String](String)
+## Browser side
 - [Event](Event)
