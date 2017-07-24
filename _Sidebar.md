@@ -1,5 +1,4 @@
 ## Foundation
-- [\$](\$)
 - [is](is)
 - [de](de)
 - [Function](Function)
@@ -7,4 +6,5 @@
 - [Array](Array)
 - [String](String)
 ## Browser
+- [\$](\$)
 - [Event](Event)
