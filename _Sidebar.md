@@ -5,3 +5,4 @@
 - [Object](Object)
 - [Array](Array)
 - [String](String)
+- [Event](Event)
