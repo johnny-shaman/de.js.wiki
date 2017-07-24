@@ -6,5 +6,5 @@
 - [Object](Object)
 - [Array](Array)
 - [String](String)
-## Browser side
+## Browser
 - [Event](Event)
