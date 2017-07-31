@@ -31,4 +31,4 @@ let MyButton = function () {
 $.body.$(article.$(new MyButton()));
 ~~~
 
-Let's hack it!
+Let's happy hacking!
