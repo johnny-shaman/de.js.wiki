@@ -5,11 +5,7 @@ de is juicy object
 - de.al(setPrototypeOf,  PropertyDescriptors)  
 Object.create shorthand
 - de.fine(Any, PropertyDescriptors)  
-Object.defineProperties shorthand
-- de.ep(Any)((value, key) => do somthing)  
-Object and Array repeats to the tip of branched chain and do callback  
-return Any  
-de.ep is curried function then you can call de.ep((value, key) => do somthing)(Any)
+Object.defineProperties shorthand  
 
 ### And Property Descriptor's setting be easly.
 
