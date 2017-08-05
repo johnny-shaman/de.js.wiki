@@ -19,6 +19,9 @@ It's shorthand of get this object's property descriptors Object.
 - .keys  
 It's shorthand of get this object's keys Array.  
   
+- .length  
+It's shorthand of get this object's keys Array.length.  
+  
 - ({$: EventTarget}).on(eventType)  
 ({$: EventTarget}).off(eventType)  
 If this.$ is EventTarget, this object has Method of handleEvent.  
@@ -35,6 +38,9 @@ It's shorthand like for in loop about functional method
 - .deep((v, k) => do something)  
 This object or array repeats to the tip of branched chain and do callback  
   
+- .deal  
+It's shorthand of gets new object set prototype of this object.  
+  
 - .copy  
 It's shorthand of get this object's copy;  
 Caution: If this object's property refer other objects, it keep up refering.  
@@ -42,9 +48,6 @@ Caution: If this object's property refer other objects, it keep up refering.
 - .clone  
 It's shorthand of get this object's deepest copy;  
 Caution: If this object's property refer other objects, it refer is changed copied objects.  
-  
-- .deal  
-It's shorthand of gets new object set prototype of this object.  
   
 - .map((v, k) => set return do something result)  
 It's shorthand like mapping functional method  
