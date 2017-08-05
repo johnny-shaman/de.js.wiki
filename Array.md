@@ -1,8 +1,5 @@
 ## Define of Array.prototype  
   
-- ._()  
-It's shorthand of [].splice  
-  
 - .id()  
 It's shorthand of [].indexOf  
   
