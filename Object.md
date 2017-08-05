@@ -19,7 +19,7 @@ It's shorthand of get this object's property descriptors Object.
 - .keys
 It's shorthand of get this object's keys Array.  
   
-- ({$: EventTarget}).on(eventType)  
+- ({$: EventTarget}).on(eventType)
 - ({$: EventTarget}).off(eventType)  
 If this.$ is EventTarget, this object has Method of handleEvent.  
 and can simulate listen event and methods inner this scope is constructions this  
