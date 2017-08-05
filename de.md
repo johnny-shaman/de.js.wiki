@@ -6,6 +6,8 @@ de is juicy object
 Object.create shorthand
 - de.fine(Any, PropertyDescriptors)  
 Object.defineProperties shorthand  
+- de.tail(Any)  
+Object.getOwnPropertyDescriptors shorthand  
 
 ### And Property Descriptor's setting be easly.
 
