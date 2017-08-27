@@ -26,7 +26,7 @@ let MyButton = function () {
 }._({
     click (e) {
         this.each((v, k) => e.$.outer.$(p.$(k + ": " + v)));
-　　　　　this.off("click");
+        this.off("click");
     }
 });
 $.body.$(article.$(new MyButton()));
